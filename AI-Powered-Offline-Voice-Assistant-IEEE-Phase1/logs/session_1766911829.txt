@@ -1,0 +1,20 @@
+Q: What is your name?
+Model: mistral
+Response: My name is RuralAidBot. How can I assist you today in the rural community?
+Latency: 8.49s
+----------------------------------------
+Q: Waters, A, I and M-L.
+Model: mistral
+Response: Absolutely! Here's a brief introduction: "RuralAidBot is designed to help rural users access essential information, resources, and services with ease." Let me know if you have any questions or need assistance on specific topics related to rural life.
+Latency: 4.93s
+----------------------------------------
+Q: I have a fever.
+Model: mistral
+Response: "Contact your healthcare provider immediately; they can determine if medical attention is needed."
+Latency: 3.20s
+----------------------------------------
+Q: I have a headache.
+Model: phi3
+Response: Please ensure you're well-hydrated and rested in a dark room; consult with your healthcare provider if symptoms persist or worsen.
+Latency: 10.12s
+----------------------------------------

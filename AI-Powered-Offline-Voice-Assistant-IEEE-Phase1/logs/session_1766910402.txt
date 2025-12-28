@@ -1,0 +1,40 @@
+Q: What is your name?
+Model: mistral
+Response: My name is RURAL-Assistant. I'm here to help you with various tasks in rural areas!
+Latency: 14.38s
+----------------------------------------
+Q: What is cassette control?
+Model: mistral
+Response: Cassette control refers to the operation and manipulation of audio cassettes, including playing, pausing, rewinding, fast-forwarding, or changing tracks on a tape player.
+Latency: 4.37s
+----------------------------------------
+Q: I have a headache
+Model: KB-health
+Response: Rest in quiet place, stay hydrated. See doctor if severe.
+Latency: 0.00s
+----------------------------------------
+Q: I never stomach pain
+Model: KB-health
+Response: Avoid heavy food, drink water, rest. See doctor if persists.
+Latency: 0.00s
+----------------------------------------
+Q: Who is that chief minister of Tamil Nadu?
+Model: mistral
+Response: The current Chief Minister of Tamil Nadu is M.K. Stalin (as of March 2023).
+Latency: 3.72s
+----------------------------------------
+Q: Stop.
+Model: phi3
+Response: Understood. Please continue your input without the stop command. How can I assist you further?
+Latency: 9.97s
+----------------------------------------
+Q: Exceed.
+Model: gemma:2b
+Response: Sounds great! I'm ready to assist you with your rural needs. What can I do for you today?
+Latency: 10.75s
+----------------------------------------
+Q: Wait.
+Model: mistral
+Response: Understood! I will keep my responses brief and to the point, as requested.
+Latency: 14.76s
+----------------------------------------

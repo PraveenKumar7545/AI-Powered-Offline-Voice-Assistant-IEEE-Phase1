@@ -1,0 +1,113 @@
+{
+    "agriculture": [
+        {
+            "keyword": "pest control maize",
+            "response": "Use neem oil spray or introduce ladybugs. Remove affected plants."
+        },
+        {
+            "keyword": "poor soil",
+            "response": "Add organic compost or manure. Rotate crops to improve fertility."
+        },
+        {
+            "keyword": "save water farming",
+            "response": "Use drip irrigation and mulch to retain soil moisture."
+        },
+        {
+            "keyword": "crop failure",
+            "response": "Check nutrients, pests, or drought. Add compost and consult experts."
+        },
+        {
+            "keyword": "store crops",
+            "response": "Keep in dry, ventilated storage. Use airtight containers."
+        }
+    ],
+    "health": [
+        {
+            "keyword": "fever",
+            "response": "Rest, stay hydrated, use cool cloth. Visit clinic if it lasts."
+        },
+        {
+            "keyword": "cut wound",
+            "response": "Clean with water, apply antiseptic, cover with bandage."
+        },
+        {
+            "keyword": "stomach pain",
+            "response": "Avoid heavy food, drink water, rest. See doctor if persists."
+        },
+        {
+            "keyword": "prevent malaria",
+            "response": "Use mosquito nets, wear long sleeves, remove standing water."
+        },
+        {
+            "keyword": "find doctor",
+            "response": "Ask community leaders for nearest clinic or health worker."
+        },
+        {
+            "keyword": "headache",
+            "response": "Rest in quiet place, stay hydrated. See doctor if severe."
+        },
+        {
+            "keyword": "diarrhea",
+            "response": "Drink boiled water with ORS. Avoid dairy. Consult if severe."
+        },
+        {
+            "keyword": "cold cough",
+            "response": "Gargle salt water, rest, use steam inhalation."
+        },
+        {
+            "keyword": "skin infection",
+            "response": "Keep clean, apply antiseptic. See doctor if spreading."
+        }
+    ],
+    "general_knowledge": [
+        {
+            "keyword": "organic farming",
+            "response": "Farming without chemicals, using compost and natural methods."
+        },
+        {
+            "keyword": "purify water",
+            "response": "Boil water for 10 minutes or use purification tablets."
+        },
+        {
+            "keyword": "quality seeds",
+            "response": "Contact local agricultural cooperatives or trusted markets."
+        },
+        {
+            "keyword": "composting",
+            "response": "Turning food scraps and leaves into natural fertilizer."
+        },
+        {
+            "keyword": "prime minister india",
+            "response": "Narendra Modi is the Prime Minister of India."
+        }
+    ],
+    "reasoning": [
+        {
+            "keyword": "plant now",
+            "response": "Check soil moisture and weather. Plant if rain expected soon."
+        },
+        {
+            "keyword": "crops yellowing",
+            "response": "Possible nutrient deficiency or overwatering. Test soil."
+        },
+        {
+            "keyword": "drought crops",
+            "response": "Select drought-resistant crops like millet or sorghum."
+        },
+        {
+            "keyword": "crop rotation",
+            "response": "Alternate crops like legumes and grains for soil health."
+        }
+    ],
+    "assistant_behavior": [
+        {
+            "keyword": "assistant help",
+            "response": "Say 'Listen Up', ask a question, and I'll answer."
+        },
+        {
+            "keyword": "what can you do",
+            "response": "I answer about farming, health, and general topics."
+        }
+    ]
+}
+

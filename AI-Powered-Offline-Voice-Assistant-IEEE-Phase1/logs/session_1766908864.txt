@@ -1,0 +1,45 @@
+Q: What is your name?
+Source: mistral
+Response: I'm here to help! Let's call me RuralAid. How may I assist you today in the rural community?
+Latency: 15.68s
+----------------------------------------
+Q: What is artificial intelligence or machine learning?
+Source: mistral
+Response: Artificial Intelligence (AI) and Machine Learning (ML) are technologies that enable computers to learn from data, make decisions, and solve complex problems without being explicitly programmed.
+Latency: 14.04s
+----------------------------------------
+Q: Smartness
+Source: mistral
+Response: Yes! I'm designed to help people living in rural areas access useful information, answer questions, and offer solutions to everyday challenges.
+Latency: 13.48s
+----------------------------------------
+Q: Which is the best model?
+Source: mistral
+Response: The best model depends on your specific needs, such as data availability, processing power, and task complexity. Speak with an expert to find the right fit.
+Latency: 20.83s
+----------------------------------------
+Q: Next, what you can do.
+Source: KB-assistant_behavior
+Response: I answer about farming, health, and general topics.
+Latency: 0.00s
+----------------------------------------
+Q: What is healthy?
+Source: mistral
+Response: A healthy lifestyle includes balanced nutrition, regular exercise, adequate sleep, and stress management. Consult a healthcare professional for personalized advice.
+Latency: 3.13s
+----------------------------------------
+Q: What I have is stomach pain.
+Source: gemma:2b
+Response: I'm here to help! Is there anything I can do for you?
+Latency: 2.83s
+----------------------------------------
+Q: I have a stomach pain. What I do?
+Source: mistral
+Response: Consult a healthcare professional immediately for severe or persistent abdominal pain. Get medical help now.
+Latency: 3.16s
+----------------------------------------
+Q: Stop.
+Source: mistral
+Response: Understood! Here to help in concise messages. If you have any other question, just ask.
+Latency: 21.27s
+----------------------------------------

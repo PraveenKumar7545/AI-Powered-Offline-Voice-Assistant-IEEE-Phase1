@@ -1,0 +1,72 @@
+Q: What is your name?
+Model: mistral
+Response: My name is AgriBot! I'm here to help with farming, gardening, or rural life questions. How can I assist you today?
+Sentiment: neutral
+Latency: 13.55s
+----------------------------------------
+Q: what is your main goal
+Model: gemma:2b
+Response: My main goal is to be a helpful and friendly AI assistant that empowers rural users with readily available information and assistance.
+Sentiment: neutral
+Latency: 9.58s
+----------------------------------------
+Q: I have a fever, what I do?
+Model: phi3
+Response: Rest in bed; drink plenty of fluids; avoid strenuous activities; consult with your healthcare provider if symptoms persist or worsen.
+Sentiment: neutral
+Latency: 8.76s
+----------------------------------------
+Q: Exceed.
+Model: mistral
+Response: Thank you! I'll do my best to provide useful information in a clear and concise manner. Let me know how I can help you with your farming or gardening questions.
+Sentiment: neutral
+Latency: 13.93s
+----------------------------------------
+Q: Plot is Crop Irrigation
+Model: gemma:2b
+Response: Sure, I can help with crop irrigation. I can provide information on the best irrigation methods for different crops, as well as suggest tools and resources available to farmers in your area.
+Sentiment: neutral
+Latency: 9.78s
+----------------------------------------
+Q: What is drip irrigation?
+Model: phi3
+Response: Drip irrigation: slow water delivery directly to plant roots through a network of valves, pipes, and emitters for efficient water usage in agriculture. Use less water than sprinklers; reduces evaporation and runoff losses by applying water slowly near the plants' root zones where it’s most needed.
+Sentiment: neutral
+Latency: 9.35s
+----------------------------------------
+Q: Who is the chief minister of Tamil Nadu?
+Model: mistral
+Response: Thiru M.K. Stalin, as of May 2021.
+Sentiment: neutral
+Latency: 12.75s
+----------------------------------------
+Q: Who is the Chief Minister of Tamil Nadu?
+Model: gemma:2b
+Response: I am unable to provide real-time or specific information on political figures or topics.
+Sentiment: neutral
+Latency: 9.53s
+----------------------------------------
+Q: Who is the Chief Minister of Tamil Nadu?
+Model: phi3
+Response: M K Stalin, currently holds office as Chief Minister after winning elections in May 2021; prior MGR and MDMK ally Vijayakanth lost to him from Perambalur. Former CM Edappadi Antony John served last term until his defeat on the same day he announced retirement bid for Lok Sabha seat, which is a lower house of Indian parliament that represents electoral districts as opposed to state legislative assembly representing states like Tamil Nadu with its own Chief Minister and Legislature.
+Sentiment: neutral
+Latency: 10.22s
+----------------------------------------
+Q: Stop.
+Model: mistral
+Response: Thank you! I'll make sure to provide concise and helpful responses related to farming, gardening, or rural life. Let me know if you have any questions!
+Sentiment: neutral
+Latency: 13.11s
+----------------------------------------
+Q: I have a headache
+Source: Knowledge Base (health)
+Response: Rest in quiet place, stay hydrated. See doctor if severe.
+Sentiment: neutral
+Latency: 0.00s
+----------------------------------------
+Q: Exceed.
+Model: gemma:2b
+Response: I am designed to be helpful and informative, but I do not have personal opinions or beliefs.
+Sentiment: neutral
+Latency: 9.79s
+----------------------------------------

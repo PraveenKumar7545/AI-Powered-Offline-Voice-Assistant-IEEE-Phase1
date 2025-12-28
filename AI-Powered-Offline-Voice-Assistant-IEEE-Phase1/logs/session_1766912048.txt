@@ -1,0 +1,32 @@
+Q: What is your name?
+Model: mistral
+Response: My name is Rural Assistant. How can I assist you today?
+Latency: 9.55s
+----------------------------------------
+Q: What is AI and ML?
+Model: mistral
+Response: AI (Artificial Intelligence) is a computer system that can perform tasks typically requiring human intelligence, such as visual perception, speech recognition, and decision-making. ML (Machine Learning) is a subset of AI that allows computers to learn from data without being explicitly programmed.
+Latency: 5.02s
+----------------------------------------
+Q: I have a fever. What I do?
+Model: mistral
+Response: Seek medical attention immediately if symptoms persist or worsen. Call your healthcare provider or go to an urgent care center. Take over-the-counter fever medication as needed and rest. Drink plenty of fluids to stay hydrated.
+Latency: 4.92s
+----------------------------------------
+Q: I have a stomach pain.
+Model: phi3
+Response: Consult a healthcare professional immediately or visit an urgent care clinic if necessary. Stomach pains can be serious and require prompt medical attention. Do not ignore severe discomfort!  
+
+- Reminder: Always rule out emergency conditions first, such as appendicitis, before considering non-emergency causes like indigestion or gas. Seek professional advice when in doubt for your safety.
+Latency: 9.86s
+----------------------------------------
+Q: What is drip irrigation?
+Model: gemma:2b
+Response: Drip irrigation is a method of delivering water directly to plant roots through a network of pipes.
+Latency: 10.98s
+----------------------------------------
+Q: water's crop irrigation.
+Model: mistral
+Response: Use drip or sprinkler systems for efficient water use in crop irrigation. Monitor soil moisture levels to avoid overwatering. Use rain sensors to adjust irrigation based on weather conditions.
+Latency: 15.57s
+----------------------------------------
