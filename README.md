@@ -9,7 +9,7 @@ Final Year IEEE Research Project – Phase 1
 ## Author
 **M. Praveen Kumar**  
 B.Tech – Information Technology  
-Final Year (2025)
+Final Year (2026)
 
 ## Publication Status
 Published in IEEE Xplore Digital Library  
